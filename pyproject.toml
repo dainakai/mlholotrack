@@ -1,0 +1,21 @@
+[project]
+name = "hologram-depth-tracking"
+version = "0.1.0"
+description = "Inline hologram projection, 2D tracking, and depth detection sample pipeline."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "lap>=0.5.13",
+    "numpy>=2.4.4",
+    "opencv-python>=4.13.0.92",
+    "torch>=2.12.0",
+    "tqdm>=4.67.3",
+    "ultralytics>=8.4.47",
+]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = []
